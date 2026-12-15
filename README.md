@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,552 · **Forks**: 856 · **Open issues**: 351 · **Contributors**: 67
+- **Stars**: 23,555 · **Forks**: 856 · **Open issues**: 352 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 272 · **Open PRs**: 24 · **Closed issues**: 163 · **Open issues**: 188 · **Commits**: 1140
+- **Releases**: 49 · **Merged PRs**: 272 · **Open PRs**: 24 · **Closed issues**: 163 · **Open issues**: 189 · **Commits**: 1140
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 1 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 2 | 4 | 1 | 1 | 2 |
-| 360d | 2025-12-19 | 0 | 9 | 8 | 4 | 5 | 13 |
-| last720d | 2024-12-24 | 0 | 45 | 16 | 9 | 15 | 54 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-16 | 0 | 1 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-18 | 0 | 2 | 4 | 1 | 2 | 2 |
+| 360d | 2025-12-20 | 0 | 9 | 8 | 4 | 6 | 13 |
+| last720d | 2024-12-25 | 0 | 45 | 16 | 9 | 16 | 54 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for slim lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:13:42Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:33:22Z._
